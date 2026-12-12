@@ -1,7 +1,0 @@
-#NEXUS
-[Reconstructed from the recorded trimmed alignment length and partition models.]
-begin sets;
-    charset DI = 1-116;
-    charset AA = 117-232;
-    charpartition joint = GH_LLM_3DI+F+G4:DI, LG+F+G4:AA;
-end;
